@@ -13,6 +13,6 @@ Here is my text.
 
 #### Heading 4
 
-![An image of an excited person. ](https://github.com/sudenurozcan/Writing-Samples.git)
+![An image of an excited person. ](https://github.com/sudenurozcan/Writing-Samples/blob/main/excited.jpg)
 
 Welcome to the Writing-Samples wiki!
