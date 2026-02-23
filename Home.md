@@ -14,4 +14,5 @@ Here is my text.
 #### Heading 4
 
 ![An image of an excited person. ](https://github.com/sudenurozcan/Writing-Samples.git)
+
 Welcome to the Writing-Samples wiki!
