@@ -1,3 +1,8 @@
+# Table of Contents
+1. [My Topic Title](#My-Topic-Title)
+2. [My topic subtitle](#my-topic-subtitle)
+
+
 # Heading 1
 
 Here is my text.
@@ -17,8 +22,5 @@ Here is my text.
 
 [sudenurmercan@gmail.com](sudenurmercan@gmail.com)
 
-# Table of Contents
-1. [My Topic Title](#My-Topic-Title)
-2. [My topic subtitle](#my-topic-subtitle)
 
 Welcome to the Writing-Samples wiki!
