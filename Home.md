@@ -1,5 +1,5 @@
 # Table of Contents
-1. [My Topic Title](#My-Topic-Title)
+1. [Common Information Types](#Common-Information-Types)
 2. [My topic subtitle](#my-topic-subtitle)
 
 | col1 | col2 | col3 |
